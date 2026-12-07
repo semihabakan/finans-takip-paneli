@@ -1,0 +1,19 @@
+
+@import "tailwindcss";
+
+@keyframes slowFloat {
+  0%, 100% {
+    transform: translate(0px, 0px) scale(1);
+  }
+  50% {
+    transform: translate(30px, -20px) scale(1.06);
+  }
+}
+
+.animate-slow-float {
+  animation: slowFloat 18s ease-in-out infinite;
+}
+
+.animate-slow-float-delayed {
+  animation: slowFloat 24s ease-in-out infinite reverse;
+}
